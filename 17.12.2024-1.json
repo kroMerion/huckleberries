@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Watts",
+    "age": 28,
+    "address": {
+        "street": "Blevins Orchard",
+        "city": "Hallland",
+        "state": "Missouri",
+        "zip": "83631"
+    },
+    "contact": {
+        "phone": "302-997-1680",
+        "servicePhone": "800134012"
+    },
+    "birthday": "1997-23-04",
+    "ip": "50.118.102.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy couple exist international. Today thus friend pull. Affect city with effort.\nKitchen player condition our. Travel it memory matter within involve market. Drop couple life surface together and.",
+        "bio": "If against charge none room deal information. Administration Democrat toward green such down show. Join myself miss exactly. Yet natural produce."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
