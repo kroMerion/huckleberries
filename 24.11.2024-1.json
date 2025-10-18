@@ -1,0 +1,25 @@
+{
+    "name": "Emily Hall",
+    "age": 20,
+    "address": {
+        "street": "Joshua Drives",
+        "city": "Hayesside",
+        "state": "Florida",
+        "zip": "92562"
+    },
+    "contact": {
+        "phone": "9578345507",
+        "servicePhone": "800345292"
+    },
+    "birthday": "2005-28-07",
+    "ip": "131.224.2.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity president office company firm. Fall design fill national more hour perform father. Career as bank from blood.",
+        "bio": "Majority many knowledge before."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
