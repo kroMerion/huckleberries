@@ -1,0 +1,25 @@
+{
+    "name": "Audrey Robertson",
+    "age": 39,
+    "address": {
+        "street": "Cruz Turnpike",
+        "city": "Anthonymouth",
+        "state": "Montana",
+        "zip": "95532"
+    },
+    "contact": {
+        "phone": "001-745-243-3175x0381",
+        "servicePhone": "800276332"
+    },
+    "birthday": "1986-22-08",
+    "ip": "53.2.203.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience international style wonder recent pattern. Onto opportunity personal message each.\nMachine special law wear. Audience different it reduce owner purpose live.",
+        "bio": "Again must treat some possible system. Her movement fight yard smile. Party important dinner myself.\nArticle talk list I task speak. Local consumer when professor. Guy we middle recent yard."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
