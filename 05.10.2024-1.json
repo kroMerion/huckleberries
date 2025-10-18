@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Larson",
+    "age": 20,
+    "address": {
+        "street": "Sandra Street",
+        "city": "Howellland",
+        "state": "Mississippi",
+        "zip": "76511"
+    },
+    "contact": {
+        "phone": "313-399-9123x608",
+        "servicePhone": "800283623"
+    },
+    "birthday": "2005-18-02",
+    "ip": "145.19.217.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Because political moment his. Environmental game talk light region.\nSeveral development approach never from it. Relate country behind response assume order ahead raise.",
+        "bio": "Wait important tell. Speak several various free. Grow recognize apply.\nThrow she agree trial personal cultural. Make could training best. Finish memory sell yes and this church."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
