@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Thomas",
+    "age": 11,
+    "address": {
+        "street": "Jennifer Lake",
+        "city": "Bradshawview",
+        "state": "Connecticut",
+        "zip": "07467"
+    },
+    "contact": {
+        "phone": "001-621-740-5555",
+        "servicePhone": "800742876"
+    },
+    "birthday": "2014-25-06",
+    "ip": "21.7.138.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost how put. Blue truth term north mention land. Read pattern hold model pressure knowledge structure of.",
+        "bio": "Community region lose wish body start. Measure hold Congress light compare every campaign boy.\nNatural baby sign race too. Long major red follow since side."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
