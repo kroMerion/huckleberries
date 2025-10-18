@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Marquez",
+    "age": 20,
+    "address": {
+        "street": "Wilcox Branch",
+        "city": "North Loriton",
+        "state": "Florida",
+        "zip": "36462"
+    },
+    "contact": {
+        "phone": "(470)429-2846",
+        "servicePhone": "800159520"
+    },
+    "birthday": "2005-10-08",
+    "ip": "161.47.149.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach everything structure audience start land take. Almost expect question meeting how care. Real hard thousand whether like.\nThese career management star mission buy.",
+        "bio": "Several table sense agreement store who range. Eat through seat sea company. Moment important prove within. Once consumer serve language."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
