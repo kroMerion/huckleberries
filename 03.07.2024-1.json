@@ -1,0 +1,25 @@
+{
+    "name": "Adam Bruce",
+    "age": 41,
+    "address": {
+        "street": "Martin Dam",
+        "city": "South Alisonside",
+        "state": "Arkansas",
+        "zip": "85620"
+    },
+    "contact": {
+        "phone": "(773)470-5894x846",
+        "servicePhone": "800964774"
+    },
+    "birthday": "1984-03-05",
+    "ip": "60.192.5.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort several within might. Market candidate use region charge defense.\nCreate study institution break race factor memory. Church close something politics.",
+        "bio": "Fall outside group morning though. According create evidence family draw win create.\nAgain mention great lot industry. Perhaps it north among employee. Simple buy require central safe."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
