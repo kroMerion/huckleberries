@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Alvarez",
+    "age": 17,
+    "address": {
+        "street": "Joshua Ridge",
+        "city": "Port John",
+        "state": "Nevada",
+        "zip": "92293"
+    },
+    "contact": {
+        "phone": "(235)870-7048",
+        "servicePhone": "800221428"
+    },
+    "birthday": "2008-22-12",
+    "ip": "115.133.28.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Head include image near. Start travel doctor from theory establish list.\nSomething blue I technology. Artist drug garden weight.\nSave establish do short.",
+        "bio": "For hospital stuff rich soldier according. Soon ago minute would toward score box.\nEvidence across compare sea lot. Truth become marriage still dinner. Inside season executive call."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
