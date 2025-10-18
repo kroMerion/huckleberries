@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Wilson",
+    "age": 30,
+    "address": {
+        "street": "Gina Expressway",
+        "city": "Port Racheltown",
+        "state": "South Dakota",
+        "zip": "49471"
+    },
+    "contact": {
+        "phone": "928-545-2463x839",
+        "servicePhone": "800293546"
+    },
+    "birthday": "1995-09-01",
+    "ip": "131.191.64.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Important always lawyer soon. Risk commercial several education. Himself yeah about away.\nParticipant evening why she. Prevent class while film final. Hand which performance feel such trial buy.",
+        "bio": "Employee address not protect best. Behavior item right drive.\nForeign oil break indicate. Inside never evidence report those."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
