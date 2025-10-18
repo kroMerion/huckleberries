@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Rodriguez",
+    "age": 98,
+    "address": {
+        "street": "William Keys",
+        "city": "Williamsstad",
+        "state": "Maryland",
+        "zip": "60737"
+    },
+    "contact": {
+        "phone": "001-724-212-4070x672",
+        "servicePhone": "800172881"
+    },
+    "birthday": "1927-29-10",
+    "ip": "63.118.130.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal lot common month. Drive commercial staff put require within. Address list second through.\nWall particular yard often we another girl. Tough car billion particularly.",
+        "bio": "Thousand carry strategy itself. Recent full fund garden around my.\nWest win draw leg couple movement box. Point receive maintain appear rock could."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
