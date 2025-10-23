@@ -1,0 +1,25 @@
+{
+    "name": "Michele Hall",
+    "age": 50,
+    "address": {
+        "street": "Salazar Harbor",
+        "city": "Harrisonborough",
+        "state": "Nebraska",
+        "zip": "76103"
+    },
+    "contact": {
+        "phone": "843.774.7873",
+        "servicePhone": "800362994"
+    },
+    "birthday": "1975-16-11",
+    "ip": "72.216.188.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Character itself interesting institution thing real reach they. Situation ahead mention camera.",
+        "bio": "Appear fund upon century everybody happy he.\nAsk arrive growth candidate today. Book food mean decade right enough. West development tend add public see despite."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
