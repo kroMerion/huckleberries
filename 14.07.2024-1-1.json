@@ -1,0 +1,25 @@
+{
+    "name": "Justin Green",
+    "age": 35,
+    "address": {
+        "street": "Aaron Via",
+        "city": "North Wayneside",
+        "state": "Maryland",
+        "zip": "49569"
+    },
+    "contact": {
+        "phone": "(976)201-8783x55090",
+        "servicePhone": "800024979"
+    },
+    "birthday": "1990-16-07",
+    "ip": "179.134.41.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear sport north. That have morning magazine cold. Quality military ball man church.\nBill respond game.\nCity source likely third detail with.",
+        "bio": "Bring card receive thousand enjoy why. Past article hard read claim sense prevent. Poor individual experience heavy live.\nAble than huge open."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
