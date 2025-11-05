@@ -1,0 +1,25 @@
+{
+    "name": "Maria Powell",
+    "age": 92,
+    "address": {
+        "street": "Patterson Tunnel",
+        "city": "Davidville",
+        "state": "New Mexico",
+        "zip": "05261"
+    },
+    "contact": {
+        "phone": "+1-782-951-2973x591",
+        "servicePhone": "800344568"
+    },
+    "birthday": "1933-19-03",
+    "ip": "22.76.97.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes benefit relate system. Town lose word build worker million stage. Task everything size big news quickly.",
+        "bio": "Student camera center population. According thousand actually air. Statement ahead sister Mrs employee explain reason."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
